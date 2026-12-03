@@ -1,0 +1,15 @@
+{
+  "summary": {
+    "input_rows": 12,
+    "output_rows": 10,
+    "changed_cells": 3,
+    "blank_cells": 2,
+    "duplicate_rows": 2,
+    "removed_rows": 2
+  },
+  "options": {
+    "trim": true,
+    "deduplicate": true
+  },
+  "source_sha256": "1a2db6aaa4d73e758d8a4b374d8d4cc83e0910176bb468e71e99112043566042"
+}
